@@ -185,10 +185,7 @@ print("Learned Bias   :", model.linear.bias.item())
 
 ```
 
-### Dataset Information
-
-<img width="506" height="362" alt="684528513-3d52c1a1-7c8d-45cb-902b-5d5fc82ca742 (1)" src="https://github.com/user-attachments/assets/a17f0a0b-abda-4365-aeff-04e40870ae52" />
-
+### Dataset Information:
 
 ### OUTPUT
   ### Training Loss Vs Iteration Plot :
