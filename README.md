@@ -197,6 +197,7 @@ print("Learned Bias   :", model.linear.bias.item())
 
 ### New Sample Data Prediction
 <img width="506" height="365" alt="684528945-59d86302-a195-4a28-ab77-8b0c7a6abad3" src="https://github.com/user-attachments/assets/9316c193-27d0-43e7-b006-ed717e87962c" />
+<img width="632" height="126" alt="image" src="https://github.com/user-attachments/assets/34f9747f-b92c-4ad0-b7b1-b45b7cf26396" />
 
 
 ## RESULT
